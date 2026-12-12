@@ -33,6 +33,11 @@
 
 function procesarPedido(pedido) {
   // tu código aquí
+  let copia = pedido
+  copia.push(copia.shift())
+  copia.unshift("bebida")
+
+  return copia
 }
 
 // No borres esta línea: permite que los tests usen tu función
